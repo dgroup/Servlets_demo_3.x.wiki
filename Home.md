@@ -5,3 +5,6 @@
 * [JDBC 4 quick overview](https://today.java.net/pub/a/today/2007/04/10/whats-new-in-jdbc-40.html)
 * [JDBC tutorial](http://docs.oracle.com/javase/tutorial/jdbc/basics/gettingstarted.html)
 * [Servlet media types](http://www.iana.org/assignments/media-types/media-types.xhtml)
+* Datasource (Gradle + H2)
+  - [Data source in Jetty](http://blog.max.berger.name/2010/04/datasource-in-jetty-through-jndi.html)
+  - [Grade+Jetty+H2](https://github.com/jamescarr/gradle-jetty-h2)
