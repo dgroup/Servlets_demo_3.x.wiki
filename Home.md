@@ -8,3 +8,4 @@
 * Datasource (Gradle + H2)
   - [Data source in Jetty](http://blog.max.berger.name/2010/04/datasource-in-jetty-through-jndi.html)
   - [Grade+Jetty+H2](https://github.com/jamescarr/gradle-jetty-h2)
+* [Serenity+Cucumber JVM](http://thucydides.info/docs/serenity-staging/)
