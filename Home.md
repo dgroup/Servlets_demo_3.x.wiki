@@ -9,3 +9,5 @@
   - [Data source in Jetty](http://blog.max.berger.name/2010/04/datasource-in-jetty-through-jndi.html)
   - [Grade+Jetty+H2](https://github.com/jamescarr/gradle-jetty-h2)
 * [Serenity+Cucumber JVM](http://thucydides.info/docs/serenity-staging/)
+* [Weld](http://weld.cdi-spec.org/). Contexts and Dependency Injection for the Java EE Platform
+* [jetty-env.xml](https://docs.codehaus.org/display/JETTY/jetty-env.xml) location
